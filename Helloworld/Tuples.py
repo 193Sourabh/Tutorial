@@ -1,5 +1,0 @@
-tuple1 = (0,1,2,3,31,2,3,1,3,2,3)
-# res = tuple1.count(3)
-# res = tuple1.index(311)
-# res = tuple1.index(3,4,8)
-print('Index of 3 in the tuple is:', res)
